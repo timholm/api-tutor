@@ -1,0 +1,16 @@
+# api-tutor
+
+> CLI tool for generating high-quality LLM training examples from private library source code
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+
+## Source Files
+
+- [internal/parser/parser.go](internal/parser/parser.go): Parser registry, file/directory dispatching, language detection
+- [internal/parser/golang.go](internal/parser/golang.go): Go language parser using go/ast and go/doc
+- [internal/parser/python.go](internal/parser/python.go): Python language parser using regex-based extraction
+- [internal/parser/types.go](internal/parser/types.go): APIEntity, Parameter, Language, EntityKind type definitions
+- [internal/config/config.go](internal/config/config.go): Configuration loading, defaults, environment variable overrides
