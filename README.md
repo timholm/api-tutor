@@ -9,7 +9,7 @@ Enterprise developers can't effectively use AI coding assistants with internal A
 ## Install
 
 ```bash
-go install github.com/factory/api-tutor@latest
+go install github.com/timholm/api-tutor@latest
 ```
 
 ## Usage
